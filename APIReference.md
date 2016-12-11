@@ -39,7 +39,7 @@ curl -kv \
 http://192.168.33.50:3000/users/1
 ```
 
-# POST /users/{user_id}/names
+## POST /users/{user_id}/names
 
 ```
 curl -kv \
@@ -58,7 +58,7 @@ curl -kv \
 http://192.168.33.50:3000/users/1/names
 ```
 
-# PUT /users/{user_id}/names/{name_id}
+## PUT /users/{user_id}/names/{name_id}
 
 ```
 curl -kv \
