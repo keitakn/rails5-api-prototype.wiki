@@ -20,3 +20,21 @@ curl -kv \
 ' \
 http://192.168.33.50:3000/users
 ```
+
+## PUT /users/{user_id}
+
+```
+curl -kv \
+-H "Accept: application/json" \
+-H "Content-type: application/json" -X PUT \
+-d '
+{
+  "user": {
+    "password_attributes": {
+      "password_hash": "JLKJ"
+    }
+  }
+}
+' \
+http://192.168.33.50:3000/users/1
+```
