@@ -38,3 +38,41 @@ curl -kv \
 ' \
 http://192.168.33.50:3000/users/1
 ```
+
+# POST /users/{user_id}/names
+
+```
+curl -kv \
+-H "Accept: application/json" \
+-H "Content-type: application/json" -X POST \
+-d '
+{
+  "name": {
+    "given_name": "🐶🐱",
+    "family_name": "🐶🐱",
+    "nickname": "ねこ",
+    "preferred_username": "いぬねこ"
+  }
+}
+' \
+http://192.168.33.50:3000/users/1/names
+```
+
+# PUT /users/{user_id}/names/{name_id}
+
+```
+curl -kv \
+-H "Accept: application/json" \
+-H "Content-type: application/json" -X PUT \
+-d '
+{
+  "name": {
+    "given_name": "🐶🐶🐶",
+    "family_name": "🐶🐶🐶",
+    "nickname": "いぬ",
+    "preferred_username": "いぬいぬ"
+  }
+}
+' \
+http://192.168.33.50:3000/users/1/names/1
+```
