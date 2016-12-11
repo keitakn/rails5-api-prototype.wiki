@@ -1,0 +1,22 @@
+## POST /users
+
+```
+curl -kv \
+-H "Accept: application/json" \
+-H "Content-type: application/json" -X POST \
+-d '
+{
+  "user": {
+    "gender": 2,
+    "birthdate": "1995-01-18",
+    "email_attributes":{
+      "email": "keita-test@gmail.com"
+    },
+    "password_attributes": {
+      "password_hash": "pass1234"
+    }
+  }
+}
+' \
+http://192.168.33.50:3000/users
+```
